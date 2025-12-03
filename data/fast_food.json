@@ -1,0 +1,30 @@
+[
+    {
+        "id": "0033083b-1b8a-4770-881d-42c60fdb1596",
+        "name": "Hot dog",
+        "price": "5",
+        "decription": "Juicy sausage wrapped in a soft bun with tasty sauces",
+        "ingredients": "Sausage, bun, ketchup, mustard, pickles."
+    },
+    {
+        "id": "9b9e37e6-bc12-4436-b5bf-bb1501e803b2",
+        "name": " French Fries",
+        "price": "15",
+        "decription": "Golden, crispy fries with a soft center. Ideal side dish for any combo.",
+        "ingredients": "Potatoes, vegetable oil, salt."
+    },
+    {
+        "id": "d498f041-646c-4585-9056-9955f108dab5",
+        "name": "Chicken Burger",
+        "price": "15",
+        "decription": "Golden, crispy fries with a soft center. Ideal side dish for any combo.",
+        "ingredients": "Chicken breast, bun, lettuce, tomato, sauce, spices."
+    },
+    {
+        "id": "f9771a6f-0fbb-44a7-b508-a226edd7b373",
+        "name": "cheeseburger",
+        "price": "8",
+        "decription": "Fresh, soft cheese with a rich creamy taste. Perfect for fast-food dishes and snacks.",
+        "ingredients": "Milk, cream, salt, natural enzymes."
+    }
+]
